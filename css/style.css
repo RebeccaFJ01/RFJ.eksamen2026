@@ -94,16 +94,134 @@ font-style: normal;
   --moerkegroen: #004832;
 }
 
-body {
-margin: 0;
- min-height: 100vh;
- background-image: url("../img/background-with-text.png");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-position: relative;
+html,body {
+    padding:0;
+    margin:0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+ }
+
+#logo {
+    position:absolute;
+    z-index:  8;
+    left:    2%;
+    top:     2%;
+    height: 10%;
+ }
+
+#main_page {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
+#pael {
+ 
+    position: absolute;
+    z-index: 3;
+    top: 30%;
+    left: 35%;
+    height: 80%;
+}
+
+#top_sign {
+    position: absolute;
+    z-index: 4;
+    height: 40%;
+    top: 31%;
+    left: 30%;
+}
+
+#light_top_sign {
+    position: absolute;
+    z-index: 4;
+    height: 29%;
+    top: 35%;
+    left: 31%;
+    animation: blink-top 10s ease-in-out infinite; 
+}
+
+@keyframes blink-top {
+    0%      {opacity: 0;}
+    20%     {opacity: 1;}
+    40%     {opacity: 1;}
+    50%     {opacity: 0;}
+    100%    {opacity: 0;}
+}
+
+
+
+#bottom_sign {
+ position: absolute;
+    z-index: 4;
+    height: 22%;
+    top: 72%;
+    left: 25%;
+   
+}
+
+#light_bottom_sign {
+ position: absolute;
+    z-index: 4;
+    height: 22%;
+    top: 72%;
+    left: 25.4%;
+    animation: blink-bottom 10s ease-in-out infinite; }
+
+@keyframes blink-bottom {
+    0%      {opacity: 0;}
+    50%     {opacity: 0;}
+    60%     {opacity: 1;}
+    90%     {opacity: 1;}
+    100%    {opacity: 0;}
+}
+
+#two_fish {
+    position: absolute;
+    z-index: 1;
+    top: 30%;
+    animation: two-fish-swims 12s linear infinite; }
+
+@keyframes two-fish-swims {
+    0%   { transform: translateX(20vw); }                 
+    30%  { transform: translateX(-100%); }                
+    30.01% { transform: translateX(100vw); }              
+    100% { transform: translateX(20vw); }                 
+}   
+
+#sooheste {
+    position: absolute;
+    z-index: 2;
+    top:10%;
+    animation: two-seahorses-swim 18s linear infinite }
+
+@keyframes two-seahorses-swim {
+    0%   { transform: translateX(50vw); }                 
+    50%  { transform: translateX(-100%); }                
+    50.01% { transform: translateX(100vw); }              
+    100% { transform: translateX(50vw); }  
+}
+
+#fish_background {
+    position: absolute;
+    z-index: 1;
+    top: 20%;
+    animation: one-fish-swims 10s linear infinite }
+
+@keyframes one-fish-swims {
+    0%   { transform: translateX(70vw); }                 
+    20%  { transform: translateX(100vw); }               
+    20.01% { transform: translateX(-100%); }             
+    100% { transform: translateX(70vw); }  
+}
+
+
+
+ /*
 body::before{
 content: "";
 position: fixed;
@@ -117,134 +235,7 @@ height: 100%;
 
 
 
-.flag-container{
-display: flex;
-
-position: fixed;
-top: 20px;
-right: 20px; 
-z-index: 2;
-}
-
-.flag-container img{
-width: 60px;
-height: auto;
-margin-left: 7px;
-}
-
-
-.akvarie{
-position: relative;
-width: 100%;
-height: 100vh;
-overflow: hidden;
-}
-
-.fisk {
-    position: absolute;
-    height: auto;
-    z-index: 3;
-}
-
-.fisk1 {
-    top: 25%;
-    width: 250px;
-    animation: fisk1 6s infinite linear;
-   transform: scaleX(-1);
-}
-
-@keyframes fisk1 {
-    0%   { left: -500px; top: 25%; }
-    25%  { top: 21%; }
-    50%  { top: 29%; }
-    75%  { top: 23%; }
-    100% { left: 100%; top: 25%; }
-}
-
-.fisk2 {
-    top: 35%;
-    width: 220px;
-    animation: fisk2 9s infinite linear;
-}
-
-@keyframes fisk2 {
-    0%   { left: 100%; top: 35%; }
-    25%  { top: 40%; }
-    50%  { top: 32%; }
-    75%  { top: 38%; }
-    100% { left: -300px; top: 35%; }
-}
-
-
-.fisk3 {
-    top: 55%;
-    width: 250px;
-    animation: fisk3 6s infinite linear ;
-    transform: scaleX(-1);
-}
-
-@keyframes fisk3 {
-   0%   { left: -300px; top: 55%; }
-    25%  { top: 50%; }
-    50%  { top: 59%; }
-    75%  { top: 52%; }
-    100% { left: 100%; top: 55%; }
-}
-
-.fisk4 {
-    top: 70%;
-    width: 250px;
-    animation: fisk4 10s infinite linear;
-    transform: scaleX(-1);
-}
-
-@keyframes fisk4 {
-    0%   { left: 100%; top: 70%; }
-    25%  { top: 65%; }
-    50%  { top: 73%; }
-    75%  { top: 67%; }
-    100% { left: -300px; top: 70%; }
-}
-
-
-.fisk5 {
-    top: 5%;
-    width: 350px;
-    z-index: 3;
-    animation: fisk5 8s infinite linear;
-    transform: scaleX(-1);
-}
-
-@keyframes fisk5{
- 0%   { left: -500px; top: 5%; }
-    25%  { top: 9%; }
-    50%  { top: 4%; }
-    75%  { top: 8%; }
-    100% { left: 100%; top: 5%; }
-}
-
-.akvarie-skilt {
-  position: absolute;
-  top: 25px;
-  left: 50%;
-  transform: translateX(-50%);
-
-  background-color: #dff5ff;
-  color: #07527a;
-  border: 3px solid #79c9e8;
-  border-radius: 20px;
-
-  padding: 15px 30px;
-  font-size: 28px;
-  font-weight: bold;
-  text-align: center;
-
-  z-index: 10;
-  pointer-events: none;
-}
-
-
-
+/*
 
 .logo{
     width: 200px;
@@ -385,3 +376,5 @@ overflow: hidden;
 #fish-facts[hidden] {
   display: none;
 }
+
+/*
