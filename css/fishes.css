@@ -1,0 +1,165 @@
+html,body {
+    padding:0;
+    margin:0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+ }
+
+ #logo {
+    position:absolute;
+    z-index:  8;
+    left:    2%;
+    top:     2%;
+    height: 10%;
+ }
+
+ #arrow {
+    position: absolute;
+    z-index: 10;
+    right: 2%;
+    bottom: 2%;
+    height: 12%;
+ }
+
+ #light_fish {
+    position: absolute;
+    z-index: 1;
+ }
+
+ #baggrund_fishes {
+    position: absolute;
+    top:      0%;
+    left:     0%;
+    width:  100%;
+    height: 100%;
+    object-fit: cover;
+ }
+
+ #sand_fish {
+    position: absolute;
+    bottom:  0;
+    width:100%;
+    z-index: 1;
+ }
+
+ 
+#stone_front {
+    position:absolute;
+     z-index: 7;
+    left:    0%;
+    height: 97%;
+}
+
+#stone_back {
+    position:absolute;
+    z-index:  1;
+    left:   -2%;
+    height: 78%;
+}
+
+#seaweed_seahorse {
+    position:absolute;
+    z-index: 0;
+    left:   10%;
+    height: 80%;
+}
+
+#cave {
+    position:absolute;
+    z-index:  5;
+    right:   0%;
+    height: 60%;
+    bottom: 20%;
+}
+
+#cave_more {
+    position:absolute;
+    z-index:  3;
+    right:  10%;
+    height: 40%;
+    bottom: 25%;
+
+}
+
+#kuglefisk {
+    position: absolute;
+    z-index:  4;
+    height: 15%;
+    animation: cave-fish-part1 10s linear infinite;
+}
+
+
+@keyframes cave-fish-part1 {
+    0%   { bottom:  20%; right: 50% }       
+    25%  { bottom:  25%; right: 100%;opacity: 1;}   
+    26%  { bottom:  25%; right: 100%;opacity: 0;}  
+    50%  { bottom:  35%; right: 5%;opacity: 0;}
+    51%  { bottom:  35%; right: 5%;;opacity: 1;}
+    100% { bottom:  20%; right: 50% }
+} 
+
+#anemone_1_clownfish {
+position: absolute;
+z-index: 9;
+height: 50%;
+bottom:-20%;
+left:   5%;
+}
+
+#anemone_2_clownfish{
+position: absolute;
+z-index: 7;
+height: 20%;
+bottom: 4%;
+left:   7%;
+}
+
+#klovnefisk { 
+position: absolute;
+z-index: 8;
+height: 10%;
+bottom: 5%;
+left:   11%;
+animation: klovn-anemone 16s linear infinite;
+}
+
+@keyframes klovn-anemone {
+    0%  {bottom:     5%;  left: 11%}
+    10% {bottom:    12%;  left: 18%}
+    20% {bottom:    12%;  left: 18%}
+    50% {bottom:    9%;   left: 50%}
+    90% {bottom:    18%;  left: 100%; opacity: 1;}
+    90.5% {bottom:   18%;  left: 100%;opacity: 0;}
+    95% {bottom:     5%;  left: 11%;opacity: 0;}
+}
+
+#pipes {
+position: absolute;
+z-index: 9;
+right: 0%;
+height: 50%;
+bottom: -30%;
+}
+
+#seahorse {
+position: absolute;
+z-index:   7;
+height:    20%;
+bottom:    7%;
+right:     1%;
+animation: seahorse-pipes 14s linear infinite;
+}
+
+@keyframes seahorse-pipes {
+    0%  {bottom:    -4%;    right: 6%;}
+    10% {bottom:     7%;    right: 6%;}
+    25% {bottom:    -4%;    right: 6%;}
+    35% {bottom:     7%;    right: 12%;}
+    45% {bottom:     7%;    right: 12%;}
+    60% {bottom:    20%;    right: 50%;}
+    95% {bottom:    20%;    right: 100%; opacity: 1;}
+    96% {bottom:    20%;    right: 100%; opacity: 0;}
+    97% {bottom:    -4%;    right: 6%; opacity: 0;}
+    100%{bottom:    -4%;    right: 6%; opacity: 1;}
+}
