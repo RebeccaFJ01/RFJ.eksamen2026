@@ -1,0 +1,31 @@
+<svg width="624" height="289" viewBox="0 0 624 289" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+svg { overflow: visible; }
+@keyframes kf_light_top_sign_2_stroke_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    stroke: rgba(255, 255, 255, 0);
+  }
+  14.115% {
+    stroke: #FFF;
+  }
+  26.38% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    stroke: #FFF;
+  }
+  44.797% {
+    stroke: rgba(255, 255, 255, 0);
+  }
+  100% {
+    stroke: rgba(255, 255, 255, 0);
+  }
+}
+#light_top_sign_2 {
+  animation: kf_light_top_sign_2_stroke_0 10s linear infinite;
+}
+</style>
+<g id="light_top_sign">
+<g id="light_top_sign_2" transform="translate(0 1.92055) rotate(-0.176629)">
+</g>
+</g>
+</svg>
