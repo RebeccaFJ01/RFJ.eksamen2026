@@ -6,6 +6,13 @@ html,body {
     overflow: hidden;
  }
 
+ img { pointer-events: none; }
+
+#kuglefisk, #klovnefisk, #seahorse, #arrow,
+.popup img {
+  pointer-events: auto;
+}
+
  #logo {
     position:absolute;
     z-index:  8;
@@ -162,4 +169,33 @@ animation: seahorse-pipes 14s linear infinite;
     96% {bottom:    20%;    right: 100%; opacity: 0;}
     97% {bottom:    -4%;    right: 6%; opacity: 0;}
     100%{bottom:    -4%;    right: 6%; opacity: 1;}
+}
+
+#kuglefisk, #klovnefisk, #seahorse { cursor: pointer; }
+
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+}
+.popup.open { display: block; }
+
+.popup img { display: block; }
+
+.popup .close {
+  position: absolute;
+  right: 2%;
+  bottom: 2%;
+  height: 12%;          /* same placement as your arrow */
+  z-index: 1;
+  cursor: pointer;
+}
+
+.popup img:not(.close) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    /* fills the screen, like your background */
 }
