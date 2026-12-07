@@ -6,10 +6,12 @@
     <link rel="stylesheet" href="css/fishes.css">
     <title>Lær alt om fisken</title>
 </head>
-<body>
+<body data-song="sound/under_the_sea.mp3">
+
     <a href="index.html">
         <img id="arrow" src="img/arrow.svg">
     </a>
+
     <img id="logo" src="img/logo.svg">
     <img id="baggrund_fishes" src="img/bagground.fish.corals.svg">
     <img id="sand_fish" src="img/sand_2.png">
@@ -22,15 +24,27 @@
     <img id="kuglefisk" src="img/kuglefisk.svg">
     <img id="klovnefisk" src="img/clownfishi.svg">
     <img id="seahorse" src="img/seahorse.svg">
-
     <img id="cave" src="img/cave.png">
     <img id="cave_more" src="img/cave_more.svg">
     <img id="stone_front" src="img/sten.left.front.png">
     <img id="stone_back" src="img/sten.left.back.png">
 
-        <section id="popup_kuglefisk">
-            <img src="img/Luk.svg">
-            <img src="img/popup_kuglefisk.svg">
-        </section>
+    <section id="popup_kuglefisk" class="popup">
+        <img class="close" src="img/Luk.svg">
+        <img src="img/popup_kuglefisk.svg">
+    </section>
+
+    <section id="popup_seahorse" class="popup">
+        <img class="close" src="img/Luk.svg">
+        <img src="img/popup_seahorse.svg">
+    </section>
+
+    <section id="popup_klovnfisk" class="popup">
+        <img class="close" src="img/Luk.svg">
+        <img src="img/popup_klovnfisk.svg">
+    </section>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
+
